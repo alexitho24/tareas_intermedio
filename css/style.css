@@ -1,24 +1,93 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+:root {
+    --naranja: #d95550;
+    --naranjamedio:#dd6662;
+    --naranjaclaro:#f89e8b;
+    --gris:#55557b;
+    --blanquito:#fff;
+}
+*{
     margin: 0;
     padding: 0;
 }
-h1 {
-    color: #333;
+body{ font-family: "lucida Sans","lucida Sans","lucida grande","lucida Sans Unicode", Geneva, verdena, sans-serif;
+    background-color: var(--naranja);
+     }
+
+.logo{
+    width: 300px;
+    position: absolute;
+    top: 0px;
+    right: 30px;
+}
+h1{
+    margin-top: 200px;
+    color: var(--blanquito);
     text-align: center;
-    margin-top: 20px;
 }
-.contenedor-lista {
-    margin: 20px;
+form{
+    border: 1px solid;
+    width: 400px;
+    margin: 45px auto;
+    text-align: center;
 }
-.contenedor-tarea {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: #fff;
-    padding: 10px;
-    border: 1px solid #eee;
-    border-radius: 5px;
-    margin-bottom: 10px;
+form input[type="text"]{
+    background-color: var(--naranja);
+    color: var(--blanquito);
+    border-style: none;
+    font-size: 1.5em;
+}
+form input[type="text"]::placeholder{
+    color: var(--naranajaclaro);
+  
+}
+form input[type="text"]:focus{
+    outline: none;
+    
+}
+form input[type="submit"]{
+    font-size: 2em;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border-style: none;
+    color: var(--naranja);
+    
+}
+form input[type="submit"]:hover{
+    background-color: var(--naranjaclaro);
+    cursor: pointer;
+    color: var(--blanquito);
+}
+.contenedor-lista{
+    width: 400px;
+    margin: 0 auto;
+    
+}
+.contenedor-tarea{
+  background-color: var(--blanquito);
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+    padding: 16px;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: 500;
+    color: var(--gris);
+}
+.btnEliminar{
+    width: 20px;
+    height: 20px;
+    transition: ease-in-out 0.5s;
+}
+.btnEliminar:hover{
+    cursor: pointer;
+    width: 35px;
+    height: 35px;
+   
+}
+#stats{
+    margin-top: 25px;
+    font-size: 1.3em;
+    color: var(--naranjaclaro);
+    text-align: centerssssss;
 }
